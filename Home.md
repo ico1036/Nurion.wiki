@@ -1,5 +1,5 @@
 ## Nurion Wiki ( test )  
-### 1. 샘플위치 
+### 1. 샘플위치( GSDC KISTI UI server )
  - hdf5샘플 위치 (by 호경): /xrootd_user/hknam/xrootd2/sample4Nurion/2018DAS/Delphes/presel  
  - delphes 샘플 위치 (by 호경) 
    - noPU: /xrootd_user/hknam/xrootd2/sample4Nurion/2018DAS/Delphes/Jet_correction
